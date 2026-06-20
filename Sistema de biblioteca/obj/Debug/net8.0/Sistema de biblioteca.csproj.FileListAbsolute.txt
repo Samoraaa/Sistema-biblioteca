@@ -1,0 +1,14 @@
+/home/samora/RiderProjects/Sistema de biblioteca/Sistema de biblioteca/bin/Debug/net8.0/Sistema de biblioteca
+/home/samora/RiderProjects/Sistema de biblioteca/Sistema de biblioteca/bin/Debug/net8.0/Sistema de biblioteca.deps.json
+/home/samora/RiderProjects/Sistema de biblioteca/Sistema de biblioteca/bin/Debug/net8.0/Sistema de biblioteca.runtimeconfig.json
+/home/samora/RiderProjects/Sistema de biblioteca/Sistema de biblioteca/bin/Debug/net8.0/Sistema de biblioteca.dll
+/home/samora/RiderProjects/Sistema de biblioteca/Sistema de biblioteca/bin/Debug/net8.0/Sistema de biblioteca.pdb
+/home/samora/RiderProjects/Sistema de biblioteca/Sistema de biblioteca/obj/Debug/net8.0/Sistema de biblioteca.GeneratedMSBuildEditorConfig.editorconfig
+/home/samora/RiderProjects/Sistema de biblioteca/Sistema de biblioteca/obj/Debug/net8.0/Sistema de biblioteca.AssemblyInfoInputs.cache
+/home/samora/RiderProjects/Sistema de biblioteca/Sistema de biblioteca/obj/Debug/net8.0/Sistema de biblioteca.AssemblyInfo.cs
+/home/samora/RiderProjects/Sistema de biblioteca/Sistema de biblioteca/obj/Debug/net8.0/Sistema de biblioteca.csproj.CoreCompileInputs.cache
+/home/samora/RiderProjects/Sistema de biblioteca/Sistema de biblioteca/obj/Debug/net8.0/Sistema de biblioteca.dll
+/home/samora/RiderProjects/Sistema de biblioteca/Sistema de biblioteca/obj/Debug/net8.0/refint/Sistema de biblioteca.dll
+/home/samora/RiderProjects/Sistema de biblioteca/Sistema de biblioteca/obj/Debug/net8.0/Sistema de biblioteca.pdb
+/home/samora/RiderProjects/Sistema de biblioteca/Sistema de biblioteca/obj/Debug/net8.0/Sistema de biblioteca.genruntimeconfig.cache
+/home/samora/RiderProjects/Sistema de biblioteca/Sistema de biblioteca/obj/Debug/net8.0/ref/Sistema de biblioteca.dll
